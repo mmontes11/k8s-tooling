@@ -101,7 +101,7 @@ ln -s /opt/krr/krr /usr/local/bin/krr
 rm -rf "$TMP_DIR"
 
 log "Installing trivy..."
-TRIVY_VERSION=${TRIVY_VERSION:-0.76.2}
+TRIVY_VERSION=${TRIVY_VERSION:-0.77.0}
 if [ "$ARCH" = "arm64" ]; then
   TRIVY_ARCH=ARM64
 else
