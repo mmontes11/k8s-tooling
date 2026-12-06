@@ -48,10 +48,10 @@ CLUSTERCTL_VERSION=${CLUSTERCTL_VERSION:-v1.14.4}
 CLUSTERCTL_URL=https://github.com/kubernetes-sigs/cluster-api/releases/download/$CLUSTERCTL_VERSION/clusterctl-linux-$ARCH
 install_bin clusterctl $CLUSTERCTL_URL
 
-log "Installing kboost..."
-KBOOST_VERSION=${KBOOST_VERSION:-0.2.0}
-KBOOST_URL=https://github.com/mmontes11/k8s-bootstrap/releases/download/v${KBOOST_VERSION}/kboost_${KBOOST_VERSION}_${ARCH}
-install_bin kboost $KBOOST_URL
+log "Installing kboot..."
+KBOOT_VERSION=${KBOOT_VERSION:-0.2.0}
+KBOOT_URL=https://github.com/mmontes11/k8s-bootstrap/releases/download/v${KBOOT_VERSION}/kboot_${KBOOT_VERSION}_${ARCH}
+install_bin kboot $KBOOT_URL
 
 log "Installing cilium..."
 CILIUM_VERSION=${CILIUM_VERSION:-v0.20.3}
