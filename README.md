@@ -31,6 +31,7 @@ Kurated Kubernetes tooling installable with one-liner command.
 - [oras](https://github.com/oras-project/oras)
 - [rclone](https://github.com/rclone/rclone)
 - [skopeo](https://github.com/podman-container-tools/skopeo)
+- [talos-config](https://github.com/mmontes11/k8s-bootstrap/blob/main/cmd/talos-config/main.go)
 - [talosctl](https://github.com/siderolabs/talos/releases)
 - [tekton](https://github.com/tektoncd/cli)
 - [trivy](https://github.com/aquasecurity/trivy)
