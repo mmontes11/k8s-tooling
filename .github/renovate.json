@@ -101,6 +101,17 @@
         "/^kubernetes.sh$/"
       ],
       "matchStrings": [
+        "TALOS_CONFIG_VERSION=\\${TALOS_CONFIG_VERSION:-(?<currentValue>.+?)}"
+      ],
+      "datasourceTemplate": "github-releases",
+      "depNameTemplate": "mmontes11/k8s-bootstrap"
+    },
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^kubernetes.sh$/"
+      ],
+      "matchStrings": [
         "CILIUM_VERSION=\\${CILIUM_VERSION:-v(?<currentValue>.+?)}"
       ],
       "datasourceTemplate": "github-releases",
