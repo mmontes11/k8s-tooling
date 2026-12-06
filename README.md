@@ -28,6 +28,7 @@ Kurated Kubernetes tooling installable with one-liner command.
 - [operator-sdk](https://github.com/operator-framework/operator-sdk)
 - [opm](https://github.com/operator-framework/operator-registry)
 - [rclone](https://github.com/rclone/rclone)
+- [talos-config](https://github.com/mmontes11/k8s-bootstrap/blob/main/cmd/talos-config/main.go)
 - [talosctl](https://github.com/siderolabs/talos/releases)
 - [tekton](https://github.com/tektoncd/cli)
 - [trivy](https://github.com/aquasecurity/trivy)
