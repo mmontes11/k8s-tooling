@@ -90,18 +90,7 @@
         "/^kubernetes.sh$/"
       ],
       "matchStrings": [
-        "KUBEADM_JOIN_CONFIG_VERSION=\\${KUBEADM_JOIN_CONFIG:-(?<currentValue>.+?)}"
-      ],
-      "datasourceTemplate": "github-releases",
-      "depNameTemplate": "mmontes11/k8s-bootstrap"
-    },
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^kubernetes.sh$/"
-      ],
-      "matchStrings": [
-        "TALOS_CONFIG_VERSION=\\${TALOS_CONFIG_VERSION:-(?<currentValue>.+?)}"
+        "KBOOST_VERSION=\\${KBOOST_VERSION:-(?<currentValue>.+?)}"
       ],
       "datasourceTemplate": "github-releases",
       "depNameTemplate": "mmontes11/k8s-bootstrap"
