@@ -90,7 +90,7 @@
         "/^kubernetes.sh$/"
       ],
       "matchStrings": [
-        "KBOOST_VERSION=\\${KBOOST_VERSION:-(?<currentValue>.+?)}"
+        "KBOOT_VERSION=\\${KBOOT_VERSION:-(?<currentValue>.+?)}"
       ],
       "datasourceTemplate": "github-releases",
       "depNameTemplate": "mmontes11/k8s-bootstrap"
