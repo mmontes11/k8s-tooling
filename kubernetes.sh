@@ -13,7 +13,7 @@ if [ -z $ARCH ]; then
 fi
 
 log "Installing kubectl..."
-KUBECTL_VERSION=${KUBECTL_VERSION:-v1.37.3}
+KUBECTL_VERSION=${KUBECTL_VERSION:-v1.37.4}
 KUBECTL_URL=https://dl.k8s.io/release/$KUBECTL_VERSION/bin/linux/$ARCH/kubectl
 install_bin kubectl $KUBECTL_URL
 
@@ -44,7 +44,7 @@ KUBEBUILDER_URL=https://github.com/kubernetes-sigs/kubebuilder/releases/download
 install_bin kubebuilder $KUBEBUILDER_URL
 
 log "Installing clusterctl..."
-CLUSTERCTL_VERSION=${CLUSTERCTL_VERSION:-v1.14.4}
+CLUSTERCTL_VERSION=${CLUSTERCTL_VERSION:-v1.15.0}
 CLUSTERCTL_URL=https://github.com/kubernetes-sigs/cluster-api/releases/download/$CLUSTERCTL_VERSION/clusterctl-linux-$ARCH
 install_bin clusterctl $CLUSTERCTL_URL
 
