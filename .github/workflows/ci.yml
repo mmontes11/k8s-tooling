@@ -46,6 +46,19 @@ jobs:
       - name: Test k9s override
         run: sudo K9S_VERSION=v0.32.4 bash k9s.sh -y
 
+  test-container:
+    name: Test container
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Test
+        run: sudo bash container.sh
+
+      - name: Test override
+        run: sudo ORAS_VERSION=1.4.0 bash container.sh
+
   test-krew:
     name: Test krew
     runs-on: ubuntu-latest

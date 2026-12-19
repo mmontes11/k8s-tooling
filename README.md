@@ -8,6 +8,7 @@ Kurated Kubernetes tooling installable with one-liner command.
 ### Tooling
 - [cilium](https://github.com/cilium/cilium-cli)
 - [cmctl](https://github.com/cert-manager/cmctl)
+- [crane](https://github.com/google/go-containerregistry)
 - [flux](https://github.com/fluxcd/flux2)
 - [helm](https://github.com/helm/helm)
 - [k9s](https://github.com/derailed/k9s)
@@ -27,7 +28,9 @@ Kurated Kubernetes tooling installable with one-liner command.
 - [openshift-local](https://developers.redhat.com/products/openshift-local/overview)
 - [operator-sdk](https://github.com/operator-framework/operator-sdk)
 - [opm](https://github.com/operator-framework/operator-registry)
+- [oras](https://github.com/oras-project/oras)
 - [rclone](https://github.com/rclone/rclone)
+- [skopeo](https://github.com/podman-container-tools/skopeo)
 - [talosctl](https://github.com/siderolabs/talos/releases)
 - [tekton](https://github.com/tektoncd/cli)
 - [trivy](https://github.com/aquasecurity/trivy)
@@ -78,6 +81,16 @@ curl -sfL https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/kubernete
 ```bash
 curl -sfL https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/storage.sh | sudo bash -s -
 ```
+
+### 📦 Container
+
+```bash
+curl -sfL https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/container.sh | sudo bash -s -
+```
+
+Installs [trivy](https://github.com/aquasecurity/trivy), [skopeo](https://github.com/podman-container-tools/skopeo), [oras](https://github.com/oras-project/oras) and [crane](https://github.com/google/go-containerregistry).
+
+These tools are also installed by the [Kubernetes](#kubernetes) installation flavour.
 
 ### 🧩 krew
 
