@@ -64,7 +64,7 @@ FLUX_URL=https://github.com/fluxcd/flux2/releases/download/v${FLUX_VERSION}/flux
 install_tar flux $FLUX_URL
 
 log "Installing cmctl..."
-CM_VERSION=${CM_VERSION:-v2.6.2}
+CM_VERSION=${CM_VERSION:-v2.7.0}
 CM_URL=https://github.com/cert-manager/cmctl/releases/download/$CM_VERSION/cmctl_linux_$ARCH.tar.gz
 install_tar cmctl $CM_URL
 
