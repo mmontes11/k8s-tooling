@@ -49,7 +49,7 @@ CLUSTERCTL_URL=https://github.com/kubernetes-sigs/cluster-api/releases/download/
 install_bin clusterctl $CLUSTERCTL_URL
 
 log "Installing kubeadm-join-config..."
-KUBEADM_JOIN_CONFIG_VERSION=${KUBEADM_JOIN_CONFIG:-0.1.0}
+KUBEADM_JOIN_CONFIG_VERSION=${KUBEADM_JOIN_CONFIG:-0.2.0}
 KUBEADM_JOIN_CONFIG_URL=https://github.com/mmontes11/k8s-bootstrap/releases/download/v${KUBEADM_JOIN_CONFIG_VERSION}/kubeadm-join-config_${KUBEADM_JOIN_CONFIG_VERSION}_${ARCH}
 install_bin kubeadm-join-config $KUBEADM_JOIN_CONFIG_URL
 
