@@ -105,7 +105,7 @@ rm -rf "$TMP_DIR"
 source <(curl -s https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/k9s.sh) -y
 
 # # container
-# source <(curl -s https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/container.sh)
+source <(curl -s https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/container.sh)
 
 # # krew
 sudo -u $USER bash -c 'curl -sfL https://raw.githubusercontent.com/mmontes11/k8s-tooling/main/krew.sh | bash'
